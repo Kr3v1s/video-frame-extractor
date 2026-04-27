@@ -1,0 +1,13 @@
+/storage/config/*
+/storage/uploads/*
+/storage/frames/*
+/storage/zips/*
+/storage/jobs/*
+!/storage/config/.gitkeep
+!/storage/uploads/.gitkeep
+!/storage/frames/.gitkeep
+!/storage/zips/.gitkeep
+!/storage/jobs/.gitkeep
+
+.DS_Store
+Thumbs.db
